@@ -199,14 +199,6 @@ LPG_Smart_Distribution_Project
 ├── app.py
 │
 └── README.md
-How to Run the Project
-1. Clone the Repository
-git clone https://github.com/your-username/LPG-Smart-Distribution-System.git
-2. Install Dependencies
-pip install pandas numpy scikit-learn streamlit matplotlib joblib
-3. Run the Dashboard
-streamlit run app.py
-
 The dashboard will open in your browser.
 
 Example Use Case
